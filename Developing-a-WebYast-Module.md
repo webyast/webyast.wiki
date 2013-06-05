@@ -1,4 +1,4 @@
-The best approach to developyour own WebYast module is to run WebYast directly from Git sources.
+The best approach to develop your own WebYast module is to run WebYast directly from Git sources.
 
 Downloading and Installing WebYast
 ----------------------------------
