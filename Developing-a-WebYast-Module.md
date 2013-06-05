@@ -9,6 +9,9 @@ Downloading and Installing WebYast
 
 1. Install all WebYast dependencies, the easiest way is just installing WebYast from RPMs in parallel to the Git checkout as the RPMs will pull all needed packages and set permissions properly.
 
+1. Install additional development packages:
+`zypper in rubygem-mocha rubygem-gettext rubygem-factory_girl_rails rubygem-restility rubygem-nokogiri`
+
 1. Set the permissions to allow you using the YaST DBus service, run `/usr/sbin/grantwebyastrights --action grant --user <your_login>` as *root*.
 
 
