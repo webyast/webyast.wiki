@@ -5,7 +5,7 @@ Downloading and Installing WebYast
 
 1. Create your own fork of the WebYast Git repository, use [this link](https://github.com/webyast/webyast/fork).
 
-1. Download your copy using `git clone git@github.com:<your_login>/webyast.git`
+1. Download your copy using `git clone git@github.com:<your_github_login>/webyast.git`
 
 1. Install all WebYast dependencies, the easiest way is just installing WebYast from RPMs in parallel to the Git checkout as the RPMs will pull all needed packages and set permissions properly.
 
