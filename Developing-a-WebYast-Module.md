@@ -27,6 +27,21 @@ Running WebYast from Git
 
 1. Connect to [http://localhost:3000](http://localhost:3000) from a browser, you should see the WebYast login screen.
 
+Structure of a Plugin
+---------------------
+
+`TODO`
+
+Writing Tests
+-------------
+
+`TODO`
+
+Packaging
+---------
+
+`TODO`
+
 
 Documentation
 -------------
