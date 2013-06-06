@@ -35,4 +35,5 @@ Documentation
 - [Ruby Documentation](http://www.ruby-doc.org/) - Ruby core and standard libraries, see the version specific documentation, e.g. [Ruby 1.8.7](http://www.ruby-doc.org/core-1.8.7/), [Ruby 1.9.3](http://www.ruby-doc.org/core-1.9.3/) or [Ruby 2.0](http://www.ruby-doc.org/core-2.0/)
 - [Ruby on Rails Guides](http://guides.rubyonrails.org/) - RoR introduction
 - [Ruby on Rails API](http://apidock.com/rails/browse) - RoR API description
+- [Haml](http://haml.info/) - alternative view template format, WebYast supports both Erb and Haml
 - [jQuery API](http://api.jquery.com/) - JavaScript framework
