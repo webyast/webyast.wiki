@@ -26,3 +26,13 @@ Running WebYast from Git
 *(Note: WebYast will use by default port 3000, if it is already in use add `--port` option and specify a different port number.)*
 
 1. Connect to [http://localhost:3000](http://localhost:3000) from a browser, you should see the WebYast login screen.
+
+
+Documentation
+-------------
+
+- [Programming Ruby](http://www.ruby-doc.org/docs/ProgrammingRuby/) - A nice introduction to Ruby
+- [Ruby Documentation](http://www.ruby-doc.org/) - Ruby core and standard libraries, see the version specific documentation, e.g. [Ruby 1.8.7](http://www.ruby-doc.org/core-1.8.7/), [Ruby 1.9.3](http://www.ruby-doc.org/core-1.9.3/) or [Ruby 2.0](http://www.ruby-doc.org/core-2.0/)
+- [Ruby on Rails Guides](http://guides.rubyonrails.org/) - RoR introduction
+- [Ruby on Rails API](http://apidock.com/rails/browse) - RoR API description
+- [jQuery API](http://api.jquery.com/) - JavaScript framework
