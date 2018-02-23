@@ -1,9 +1,9 @@
-#Localization
+# Localization
 
 We use [FastGettext](https://github.com/grosser/fast_gettext) with [Rails integration](https://github.com/grosser/gettext_i18n_rails) Ruby gems for localization support. PO/MO file backend is used so the translation process is the same as translating any other program which uses GNU gettext.
 
 
-##Collecting Translatable Strings
+## Collecting Translatable Strings
 
 Run these commands (in a GIT checkout):
 
@@ -18,7 +18,7 @@ command scans all sources for translatable strings and creates `locale/<domain>.
 file.
 
 
-##Creating a New Translation File
+## Creating a New Translation File
 
 Run:
 
@@ -32,7 +32,7 @@ will create `locale/<lang_name>/<domain>.po` file.
 Translate the strings there the same way as in any other gettext translation file.
 
 
-##Compiling the Translations
+## Compiling the Translations
 
 Files with translations need to compiled into binary (*.mo) format. This can be
 done via command:
@@ -47,16 +47,16 @@ It will compile all po files in `locale` subdirectories to mo files.
 reload it.
 
 
-#Notes for Developers
+# Notes for Developers
 
-##Translation Marks
+## Translation Marks
 
 All texts which should be translated needs to be wrapped in `_()` translation
 function. All texts in HAML files are automatically translated, no need to mark
 them (but the text in the included Ruby code needs to be marked).
 
 
-##Notes for Translators
+## Notes for Translators
 
 Gettext copies all comments which precede the translated string
 and follow after `TRANSLATORS:` keyword. Use this feature to describe
@@ -72,7 +72,7 @@ the text so the translators can translate the text properly. Example:
 _("%s %s, Builds: %s")
 ```
 
-##Plural Forms
+## Plural Forms
 
 Use `n_()` for plural forms, e.g.:
 ```ruby
@@ -101,7 +101,7 @@ In that case you need to use named parameters:
 
 See [GNU gettext manual](http://www.gnu.org/savannah-checkouts/gnu/gettext/manual/html_node/Plural-forms.html) for details about plural forms.
 
-##Using Named Parameters
+## Using Named Parameters
 
 The named parameters mentioned in the previous section allow translators to
 change the order of parameters in translations (which might be necessary in
@@ -111,7 +111,7 @@ case.
 Named parameters can also help to understand the meaning of the value,
 (%{package} is better than %s to understand it) they can help to translate the string properly.
 
-##Translating Constants
+## Translating Constants
 
 Use `N_()` for translating Ruby constants, it does not translate the string but it will be found when creating the pot file. Then use `_()` when it needs to translated later:
 
